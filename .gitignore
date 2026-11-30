@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Prefect
+.prefect/
+
+# Logs
+logs/
+*.log
+
+# Database files
+*.db
+*.duckdb
+
+# Generated exports (keep folder structure)
+exports/*
+!exports/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
