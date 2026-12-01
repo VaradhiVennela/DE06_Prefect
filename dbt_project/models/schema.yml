@@ -1,0 +1,86 @@
+
+version: 2
+
+models:
+
+  - name: dim_store
+    description: "Dimension table containing unique store identifiers."
+    columns:
+      - name: store_id
+        description: "Unique identifier for each store."
+        data_type: "INTEGER"
+        meta:
+          owner: "Data Engineering Team"
+          classification: "Internal"
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_product
+    description: "Dimension table containing unique product identifiers."
+    columns:
+      - name: product_id
+        description: "Unique identifier for each product."
+        data_type: "INTEGER"
+        meta:
+          owner: "Data Engineering Team"
+          classification: "Internal"
+        data_tests:
+          - unique
+          - not_null
+
+  - name: sales_summary
+    description: "Aggregated sales data grouped by store and product."
+    columns:
+      - name: store_id
+        description: "Store associated with the sales transactions."
+        data_type: "INTEGER"
+        meta:
+          owner: "Sales Analytics Team"
+          classification: "Internal"
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_store')
+                field: store_id
+
+      - name: product_id
+        description: "Product associated with the sales transactions."
+        data_type: "INTEGER"
+        meta:
+          owner: "Sales Analytics Team"
+          classification: "Internal"
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: product_id
+
+      - name: total_transactions
+        description: "Total number of transactions for each store and product."
+        data_type: "BIGINT"
+        meta:
+          owner: "Sales Analytics Team"
+          classification: "Internal"
+        data_tests:
+          - not_null
+
+      - name: total_quantity
+        description: "Total quantity of products sold."
+        meta:
+          owner: "Sales Analytics Team"
+          classification: "Internal"
+
+      - name: average_discount
+        description: "Average discount applied to transactions, rounded to four decimal places."
+        meta:
+          owner: "Sales Analytics Team"
+          classification: "Internal"
+
+      - name: returned_transactions
+        description: "Total returned transactions for each store and product."
+        meta:
+          owner: "Sales Analytics Team"
+          classification: "Internal"
