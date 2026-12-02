@@ -84,3 +84,21 @@ models:
         meta:
           owner: "Sales Analytics Team"
           classification: "Internal"
+
+  - name: dim_customer
+    description: "Customer dimension table containing cleaned customer details and masked email addresses."
+    columns:
+      - name: customer_id
+        description: "Unique identifier assigned to each customer."
+
+      - name: age
+        description: "Age of the customer in years."
+
+      - name: gender
+        description: "Gender information recorded for the customer."
+
+      - name: city
+        description: "City associated with the customer."
+
+      - name: email_masked
+        description: "Customer email address with the username masked to protect personal information."
