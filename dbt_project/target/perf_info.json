@@ -1,33 +1,28 @@
 {
-    "path_count": 141,
-    "parsed_path_count": 4,
-    "static_analysis_path_count": 3,
-    "static_analysis_parsed_path_count": 3,
+    "path_count": 142,
+    "parsed_path_count": 1,
+    "static_analysis_path_count": 0,
+    "static_analysis_parsed_path_count": 0,
     "is_partial_parse_enabled": true,
     "is_static_analysis_enabled": true,
-    "read_files_elapsed": 0.10591639998892788,
-    "load_macros_elapsed": 0.0004470999992918223,
-    "parse_project_elapsed": 0.7850464999937685,
-    "patch_sources_elapsed": 7.200011168606579e-06,
-    "process_manifest_elapsed": 0.0021563000045716763,
-    "load_all_elapsed": 1.1115614000009373,
+    "read_files_elapsed": 2.425388000003295,
+    "load_macros_elapsed": 0.000529499986441806,
+    "parse_project_elapsed": 0.2671771000023,
+    "patch_sources_elapsed": 6.399990525096655e-06,
+    "process_manifest_elapsed": 0.0006401000136975199,
+    "load_all_elapsed": 2.8868892999889795,
     "projects": [
         {
             "project_name": "customer_analytics",
-            "elapsed": 0.7849778999952832,
+            "elapsed": 0.2670611999928951,
             "parsers": [
                 {
-                    "parser": "model",
-                    "elapsed": 0.35330220000469126,
-                    "parsed_path_count": 3
-                },
-                {
                     "parser": "test",
-                    "elapsed": 0.43166200000268873,
+                    "elapsed": 0.2670526999863796,
                     "parsed_path_count": 1
                 }
             ],
-            "parsed_path_count": 4
+            "parsed_path_count": 1
         },
         {
             "project_name": "dbt_duckdb",
